@@ -42,3 +42,4 @@ Your <code>.config</code> folder should have the following folders.
 </ul><br>
 Launch Hyprland and it should work hopefully!
 If you have any questions or feedback email me at toolboxholder@gmail.com!
+### DISCLAIMER: NO AI WAS USED IN THE MAKING OF THIS PROJECT, I DO NOT SUPPORT AI AND WILL NOT USE IT IN ANYTHING.
