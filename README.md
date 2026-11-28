@@ -26,3 +26,18 @@ STATUS BAR FRAMEWORK (Not available through APT.) - `quickshell`<br>
 AUDIO CONTROL MANAGER (Again, should also be pre-installed but just in case, isn't available through APT either) `wpctl`<br>
 BRIGHTNESS MANAGER - `sudo apt install brightnessctl`<br>
 AUDIO PLAYER MANAGER(FOR KEYBOARD/SPEAKER AUDIO CONTROLS) `sudo apt install playerctl`<br>
+<br><br>
+# FILE INSTALLATION
+<ul>
+  <li>At the main page of the repo, press the green "<span style="background-color: #00ff00;">&lt;&gt;Code</span>" button and press <code>Download ZIP</code></li>
+  <li>Extract the ZIP file in your file explorer.</li>
+  <li>Drag all the folders inside the <code>config</code> folder to your <code>.config</code> folder inside your user directory. (i.e <code>/home/hayde/.config</code>)</li>
+</ul><br>
+Your <code>.config</code> folder should have the following folders.
+<ul>
+  <li><code>hypr</code></li>
+  <li><code>quickshell</code></li>
+  <li><code>rofi</code></li>
+</ul><br>
+Launch Hyprland and it should work hopefully!
+If you have any questions or feedback email me at toolboxholder@gmail.com!
