@@ -2,6 +2,7 @@
 <img width="1920px" height="1080px" src="themepreview1.png">
 I posted my Linux Mint rice on YouTube and was requested to share the dotfiles!
 <br><br>
+
 ### THESE STEPS ARE FOR LINUX MINT, YOU MAY BE ABLE TO CONVERT THESE STEPS FOR DIFFERENT DISTROS!!!
 ### I AM SORRY, THIS IS MY FIRST RICE!!!
 <br>
