@@ -23,6 +23,6 @@ WALLPAPER - `sudo apt install hyprpaper`<br>
 STATUS BAR FRAMEWORK (Not available through APT.) - `quickshell`<br>
 <br><br>
 # TO GET KEYBOARD BUTTONS TO WORK PROPERLY
-AUDIO CONTROL MANAGER (Again, should also be pre-installed but just in case, isn't available through APT either) `wpctl`
-BRIGHTNESS MANAGER - `sudo apt install brightnessctl`
-AUDIO PLAYER MANAGER(FOR KEYBOARD/SPEAKER AUDIO CONTROLS) `sudo apt install playerctl`
+AUDIO CONTROL MANAGER (Again, should also be pre-installed but just in case, isn't available through APT either) `wpctl`<br>
+BRIGHTNESS MANAGER - `sudo apt install brightnessctl`<br>
+AUDIO PLAYER MANAGER(FOR KEYBOARD/SPEAKER AUDIO CONTROLS) `sudo apt install playerctl`<br>
