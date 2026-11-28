@@ -1,4 +1,4 @@
-# My rainy Linux Rice\n\n
+# My rainy Linux Rice
 I posted my Linux Mint rice on YouTube and was requested to share the dotfiles!
 <br><br>
 ### THESE STEPS ARE FOR LINUX MINT, YOU MAY BE ABLE TO CONVERT THESE STEPS FOR DIFFERENT DISTROS!!!
